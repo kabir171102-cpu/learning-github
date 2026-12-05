@@ -3,6 +3,10 @@ add - adds new or changed files in your working directory to the Git staging are
             
             git add <- file name ->
 
+    # git add .
+    add all the files at one time.
+
+    
 # 2-
 commit - It is the record of change
 
