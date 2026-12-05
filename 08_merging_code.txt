@@ -11,3 +11,7 @@
 -- Way 2-
 
         Create a PR - (Pull request)
+
+        Pull Request- 
+                        It lets you tell others about changes you've pushed to a branch
+                        in a repository on Github.
