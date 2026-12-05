@@ -1,0 +1,6 @@
+# WorkFlow
+
+local git-
+
+
+Github repo ---> Clone ---> Changes ---> Add ---> Commit --> Push
