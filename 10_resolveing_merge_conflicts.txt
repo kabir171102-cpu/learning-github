@@ -1,0 +1,4 @@
+# Resolving Merge Conflicts-
+
+    An event that takes place when Git is unable to automatically resolve differrences in Code
+    betweem two commits.
