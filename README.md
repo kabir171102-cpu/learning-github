@@ -1,2 +1,4 @@
 # learning-github
-git demo
+This is my first git practice
+<br>
+Author- Kabir

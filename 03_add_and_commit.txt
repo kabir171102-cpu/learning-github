@@ -1,0 +1,9 @@
+# 1-
+add - adds new or changed files in your working directory to the Git staging area.
+            
+            git add <- file name ->
+
+# 2-
+commit - It is the record of change
+
+            git commit -m "some messages"

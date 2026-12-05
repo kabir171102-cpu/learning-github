@@ -1,0 +1,8 @@
+# Clone & Status========>>>>>
+
+Clone- Cloning a repositry on our local machine---------->
+    git clone <- some link ->
+
+
+Status- displays the state of the code----------->
+    git status
