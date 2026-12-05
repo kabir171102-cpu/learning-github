@@ -1,0 +1,26 @@
+# Git Branches-
+
+A branch in Git is a separate line of development that allows developers to work on different 
+features, make changes, or fix bugs independently without affecting the main codebase.
+
+
+Why do we use branches?
+
+1. To work on new features independently.
+2. To fix bugs without affecting the main code.
+3. To test changes safely.
+4. To merge completed work into the main branch.
+
+
+# Branch Commands------
+
+
+git branch                                  (to check branch)
+
+git branch -M main                          (to rename branch)
+
+git checkout <- branch name ->              (to navigate)
+
+git checkout -b <-new branch name ->        (to create new branch)
+
+git branch -d <- branch name ->             (to delete branch)
